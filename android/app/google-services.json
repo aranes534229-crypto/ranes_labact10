@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "133420160747",
+    "project_id": "ranes-student-app",
+    "storage_bucket": "ranes-student-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:133420160747:android:92703fedd20d23f77f10ae",
+        "android_client_info": {
+          "package_name": "com.ranes.ranes_labact7"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANk8TreGFmZ07xfTOFlDnhiIKSDeJoUGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
